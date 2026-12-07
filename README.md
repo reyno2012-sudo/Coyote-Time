@@ -1,8 +1,10 @@
 # Coyote Time · 69 个产品与工程词汇交互示例合集
+<img width="1998" height="1656" alt="image" src="https://github.com/user-attachments/assets/2dd92d5f-d1c1-4187-a6ba-9107996728cb" />
 
 按 8 个核心主题系统整理的可交互产品与工程词汇实验室（单文件零依赖，支持 GitHub Pages / Vercel 开箱即部署）。
 
 一个零依赖、单文件可运行的产品与工程交互词汇实验室。项目按 **8 个核心主题** 系统整理了 **69 个高频产品设计、交互手感与系统工程概念**（灵感源自 `@poteto` 与 `@chenchengpro` 的经典词汇整理），每个词条都配有可实时操作的对照演示，以及可直接复制给团队或 AI 的「提需求话术」。
+<img width="2007" height="1941" alt="image" src="https://github.com/user-attachments/assets/823a8b2c-4baf-423e-81b5-217a28055364" />
 
 ## 核心功能
 
@@ -19,11 +21,14 @@
 - **「提需求时的说法」一键复制**：每张卡片右下角均附有可直接复用的产品/工程沟通话术，点击 `复制` 即可粘贴进 PRD、Issue 或 AI 提示词。
 - **高阶词「应用 UI 交互映射」**：针对 Coyote Time、Impact Frame、Liveness、Deadlock Freedom、Linearizability、Vacuously True 等跨领域概念，额外提供从游戏/形式化方法到前端 UI 状态机的落地映射说明。
 - **全键盘与无障碍体验**：支持 `Ctrl+K` / `⌘K` 全局模糊搜索跳转、`j / k` 逐卡精读、浅色/深色主题记忆，以及一键开启减弱动效模式。
+<img width="1995" height="1776" alt="image" src="https://github.com/user-attachments/assets/a217f004-54a5-43c3-874d-2c9759f6a048" />
 
 ## 技术详情
 
 - **极简架构（零外部依赖）**：全站打包为单个静态 `index.html` 文件（约 206 KB），纯原生 HTML5 + CSS3 + Vanilla JavaScript 实现，无需打包构建、无需 Node.js 运行时，离线双击即可运行。
 - **视觉与主题系统**：基于 CSS Custom Properties 定义完整的语义化设计令牌（Design Tokens），支持 `data-theme="light" / "dark"` 无缝切换与 `localStorage` 状态持久化，采用响应式双栏卡片网格（桌面端左交互沙盒 + 右概念解析，移动端自动垂直堆叠）。
+- <img width="1956" height="1839" alt="image" src="https://github.com/user-attachments/assets/681a12ab-778d-473f-aa18-e93bf36c35a1" />
+
 - **交互与物理实现**：
   - 使用 `requestAnimationFrame` 实现弹簧可打断插值、物理曲面滚落与时间轴计时。
   - 使用指针事件（Pointer Events）与非线性衰减公式模拟橡皮筋越界阻尼回弹。
@@ -38,6 +43,7 @@
 ## 特性
 - **69 个完整可操作演示**：覆盖响应速度、动效手感（含 Coyote Time、Impact Frame）、信息架构、容错信任、视觉稳定性、界面文案、产品判断、系统底层与形式化正确性。
 - **高效阅读体验**：支持顶部 8 分类筛选、`Ctrl+K` 全局模糊搜索、`j / k` 逐卡切换、浅色/深色主题、减弱动效开关，以及每张卡片一键复制「提需求时的说法」。
+<img width="2007" height="840" alt="image" src="https://github.com/user-attachments/assets/4e693ca2-3fb8-48e0-8215-db54c0db1a59" />
 
 ## 部署方式
 - **GitHub Pages**：推送至 `main` 分支后，在仓库 `Settings → Pages` 中将 Source 设为 `Deploy from a branch` (`main` / `/ (root)`) 即可上线。
